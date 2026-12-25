@@ -1,4 +1,11 @@
-## Hi there 👋
+# Hi there 👋
+
+* 😄 My name is Jakub Przybylski and I am currently studying Computer Science at Gdynia Maritime University.
+* 🎯 I am interested in Artificial Intellligence and Machine Learning.
+* 📫 Email: jakubprzybylski676@gmail.com
+
+
+
 
 <!--
 **jakub-przybylski/jakub-przybylski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
